@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>我的工具</title>
+<meta name="claude:search" content="個人工具網站的入口頁，用圖錄的樣子列出基地查詢、PDF 工具、持股管理、去背修圖、歌曲製作、影片剪輯，點一下就開啟。米灰紙張質感，細線插圖配錯位的莫蘭迪色塊，粉圓體標題。">
+<meta name="description" content="基地查詢、PDF 工具、持股管理、去背修圖、歌曲製作、影片剪輯。">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EFEDE7">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23A9B6A5' d='M5 11 13 8 21 11 29 8V25L21 28 13 25 5 28Z'/%3E%3Cpath fill='none' stroke='%2333322F' stroke-width='1.6' stroke-linejoin='round' d='M3 8 11 5 19 8 27 5V22L19 25 11 22 3 25ZM11 5V22M19 8V25'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500&display=swap">
+<style>
+/* 入口頁：圖錄。每個工具一張細線插圖，色塊 .f 刻意印偏，滑過時對準。
+   增減工具：改 <main> 裡的 <a>；顏色改各自的 --c。 */
+:root{--paper:#EFEDE7;--ink:#33322F;--dim:#5B5852;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .19 0 0 0 0 .17 0 0 0 .5 -.17'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+--font-title:"Huninn","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+--font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:48px 64px 56px;background:var(--grain),var(--paper);color:var(--ink);color-scheme:light;font:400 15px/1.7 var(--font-body)}
+h1,h2{font-family:var(--font-title);font-weight:400;margin:0}
+h1{font-size:26px;line-height:1.4;letter-spacing:.2em;text-indent:.2em;text-align:center}
+main{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:40px;width:100%;max-width:1120px;margin:32px auto 0}
+a{color:inherit;text-decoration:none;text-align:center;padding:8px 0}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+svg{display:block;width:min(100%,34vh,270px);min-width:min(100%,190px);margin:0 auto;overflow:visible;fill:none;stroke:var(--ink);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.f{stroke:none;fill:var(--c);transform:translate(6px,5px);transition:transform .3s}
+a:hover .f,a:focus-visible .f{transform:none}
+h2{font-size:23px;line-height:1.5;letter-spacing:.14em;text-indent:.14em;margin-top:8px}
+p{margin:0;font-size:14px;color:var(--dim)}
+@media(max-width:700px){body{padding:28px 16px 32px}h1{font-size:24px}main{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-top:16px}svg{width:min(100%,156px);min-width:0}h2{font-size:20px;margin-top:4px}p{font-size:13px;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<h1>我的工具</h1>
+<main>
+<a style="--c:#A9B6A5" href="https://zhihao870102.github.io/urban-plan-lookup/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M22 34 67 20 112 34 157 20V96L112 110 67 96 22 110Z"/><path d="M22 34 67 20 112 34 157 20V96L112 110 67 96 22 110ZM67 20V96M112 34V110M22 62 67 48 112 62 157 48M22 86 67 72M44 27V55M89 27V55L112 62M89 55V103M112 84 157 70M134 27V55M134 77V103"/><path d="M89 82C80 71 77 66 77 60a12 12 0 0 1 24 0c0 6-3 11-12 22Z" fill="var(--paper)"/><circle cx="89" cy="60" r="4"/></svg><h2>基地查詢</h2><p>分區、法令、流程</p></a>
+<a style="--c:#DCC6BF" href="https://zhihao870102.github.io/pdf-toolbox/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M56 16H108L124 32V112H56Z"/><path d="M50 24 42 25 52 118 112 112"/><path d="M56 16H108L124 32V112H56ZM108 16V32H124M68 46H112M68 56H112M68 66H100M68 84H112M68 94H92"/><path d="M70 9V30a5 5 0 0 0 10 0V13a3 3 0 0 0-6 0V28"/></svg><h2>PDF 工具</h2><p>標註、合併、轉檔</p></a>
+<a style="--c:#A9B6C0" href="https://zhihao870102.github.io/stock-analyzer/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M24 30C48 22 72 22 90 32 108 22 132 22 156 30V104C132 96 108 96 90 106 72 96 48 96 24 104Z"/><path d="M24 30C48 22 72 22 90 32 108 22 132 22 156 30V104C132 96 108 96 90 106 72 96 48 96 24 104ZM90 32V106M36 42C50 38 66 38 78 43M36 54C50 50 66 50 78 55M36 66C50 62 66 62 78 67M36 78C50 74 60 74 66 75"/><path d="M104 88V70H112V86M118 85V58H126V84M132 84V46H140V85M102 60 116 48 126 50 142 34"/></svg><h2>持股管理</h2><p>持股、配置、風險</p></a>
+<a style="--c:#A9C3BD" href="https://zhihao870102.github.io/cutout-studio/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M90 58C98 58 100 60 100 66 112 74 114 98 102 110H78C66 98 68 74 80 66 80 60 82 58 90 58ZM90 44C74 44 68 32 70 20 84 22 92 30 90 44ZM92 40C94 24 106 18 118 20 118 34 108 42 92 40Z"/><path d="M34 14H146V118H34Z" stroke-dasharray="5 5"/><path d="M80 58H100C98 60 98 63 100 66 112 74 114 98 102 110H78C66 98 68 74 80 66 82 63 82 60 80 58ZM90 58V44C74 44 68 32 70 20 84 22 92 30 90 44ZM90 48C92 26 106 18 118 20 118 34 108 42 91 42M77 27 90 44M111 26 91 42M72 86H108"/></svg><h2>去背修圖</h2><p>去背、調色、人像</p></a>
+<a style="--c:#C9C5BB" href="https://zhihao870102.github.io/bensang-studio/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M72 32a18 18 0 0 1 36 0V62a18 18 0 0 1-36 0Z"/><path d="M72 32a18 18 0 0 1 36 0V62a18 18 0 0 1-36 0ZM72 48H108M80 18V44M90 14V44M100 18V44M73 28H107M72 38H108M62 56V62a28 28 0 0 0 56 0V56M90 90V112M68 114C74 110 106 110 112 114Z"/><path d="M36 50V66M28 54V62M44 42V74M144 50V66M152 54V62M136 42V74"/></svg><h2>歌曲製作</h2><p>寫詞、作曲、換聲</p></a>
+<a style="--c:#CDBB9C" href="https://zhihao870102.github.io/video-studio/"><svg viewBox="0 0 180 130" aria-hidden="true"><path class="f" d="M38 50H142V114H38Z"/><path d="M38 50H142V114H38ZM38 50V64H142M54 64 62 50M76 64 84 50M98 64 106 50M120 64 128 50"/><path d="M38 47 35 34 136 11 139 24ZM54 43 58 29M76 38 80 24M98 33 102 19M119 28 123 14"/><path d="M82 78V102L102 90Z"/></svg><h2>影片剪輯</h2><p>剪接、字幕、配樂</p></a>
+</main>
+</body>
+</html>
